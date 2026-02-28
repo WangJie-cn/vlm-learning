@@ -1,0 +1,38 @@
+# 数据集和模型权重（太大不上传）
+datasets/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# 环境
+.env
+.venv/
+venv/
+env/
+
+# Ruflo 运行时数据
+.swarm/
+.claude-flow/logs/
+.claude-flow/sessions/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
